@@ -1,0 +1,23 @@
+{
+  "name": "open-miniskidsteer-specs",
+  "version": "1.1.0",
+  "description": "Open CC-BY-4.0 JSON specifications for 15 stand-on mini skid steer loaders, 3 quick-attach plate standards (CII/MT/SSQA), and ISO 14397-1 load-center derating formulas. Maintained by MiniSkidSteerDB.",
+  "type": "module",
+  "homepage": "https://miniskidsteerdb.com/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/poirot1226/open-miniskidsteer-specs.git"
+  },
+  "keywords": [
+    "mini-skid-steer",
+    "compact-utility-loader",
+    "iso-14397",
+    "hydraulic-calculator",
+    "construction-equipment",
+    "engineering-data"
+  ],
+  "license": "CC-BY-4.0 AND MIT",
+  "scripts": {
+    "verify": "node examples/verify_examples.mjs"
+  }
+}

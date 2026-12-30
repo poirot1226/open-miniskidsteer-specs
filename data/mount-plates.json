@@ -1,0 +1,141 @@
+{
+  "schema_version": "1.1.0",
+  "verified_date": "2026-12-30",
+  "tolerance_disclaimer": "Import mini skid steer quick-attach plates can vary slightly by factory batch. Always verify plate inner width, top lip angle, and lower pin spacing before ordering heavy attachments.",
+  "standards": [
+    {
+      "id": "cii_dingo",
+      "name": "Mini Universal / Toro Dingo (CII)",
+      "short_name": "Dingo CII (24\")",
+      "standard_ref": "Common Industry Interface (CII) — Toro Dingo Pattern",
+      "overall_width_in": 24.0,
+      "inner_width_in": 23.75,
+      "side_wall_thickness_in": 0.125,
+      "overall_height_in": 10.25,
+      "overall_depth_in": 4.0,
+      "backplate_thickness_in": 0.25,
+      "top_bar_thickness_in": 0.5,
+      "top_lip_angle_deg": 45,
+      "pin_spacing_center_in": 14.5,
+      "pin_diameter_in": 0.875,
+      "typical_machines": [
+        "Toro Dingo (TX 427, TX 525, TX 1000, 323)",
+        "Ditch Witch (SK600, SK800, SK1050)",
+        "Vermeer (S450TX, S725TX, S925TX)",
+        "Kubota SCL1000",
+        "Bobcat MT100 (optional factory CII interface)",
+        "MechMaxx CROBA STL1000",
+        "Boleo SV25H",
+        "AGT (LRT23, KRT23, YSRT14)",
+        "Rippa (RS04, RS06 PRO)",
+        "Typhon Stomp Series"
+      ],
+      "direct_fit_ids": ["cii_dingo"],
+      "adapter_options": [
+        {
+          "target_attachment_standard": "bobcat_mt",
+          "adapter_name": "CII Machine to Bobcat MT Attachment Adapter Plate",
+          "adapter_weight_lbs": 115,
+          "forward_cg_shift_in": 8.0,
+          "practical_rating": "caution",
+          "notes": "Mechanically possible via pin-on steel adapter, but adds ~115 lb dead weight and ~8\" forward reach penalty; drastically reduces usable payload on sub-600 lb ROC loaders."
+        },
+        {
+          "target_attachment_standard": "ssqa_full",
+          "adapter_name": "Mini CII to Full-Size SSQA Adapter Plate",
+          "adapter_weight_lbs": 135,
+          "forward_cg_shift_in": 8.5,
+          "practical_rating": "not_recommended_heavy",
+          "notes": "Only safe for ultra-lightweight mechanical tools (e.g., trailer hitch receiver, light snow blade <=400 lb). Full-size 45\" SSQA hydraulic attachments typically weigh 600–1,200+ lbs and demand 15–25 GPM, exceeding mini loader stability and hydraulic limits."
+        }
+      ],
+      "source_ref": "Titan Attachments SKU 165100 Dingo Mount Plate Spec & Skid Pro CII Dimension Guide",
+      "source_url": "https://www.palletforks.com/skid-steers/mount-plates/toro-dingo-mini-skid-steer-mount-plate/165100.html",
+      "verified_date": "2026-12-30"
+    },
+    {
+      "id": "bobcat_mt",
+      "name": "Bobcat MT Series Dedicated Interface (Mini Bob-Tach)",
+      "short_name": "Bobcat MT (36\")",
+      "standard_ref": "Bobcat MT50 / MT52 / MT55 / MT85 / MT100 Proprietary Bob-Tach Mini",
+      "overall_width_in": 36.0,
+      "inner_width_in": 35.0,
+      "side_wall_thickness_in": 0.5,
+      "overall_height_in": 16.0,
+      "overall_depth_in": 4.5,
+      "backplate_thickness_in": 0.25,
+      "top_bar_thickness_in": 0.5,
+      "top_lip_angle_deg": 45,
+      "pin_spacing_center_in": 33.5,
+      "pin_diameter_in": 0.875,
+      "top_prong_spacing_in": 8.75,
+      "typical_machines": [
+        "Bobcat MT50 / MT52 / MT55",
+        "Bobcat MT85",
+        "Bobcat MT100 (standard Bob-Tach configuration)"
+      ],
+      "direct_fit_ids": ["bobcat_mt"],
+      "adapter_options": [
+        {
+          "target_attachment_standard": "cii_dingo",
+          "adapter_name": "Bobcat MT Machine to Toro Dingo CII Adapter Plate",
+          "adapter_weight_lbs": 115,
+          "forward_cg_shift_in": 8.0,
+          "practical_rating": "supported_with_derating",
+          "notes": "Common aftermarket conversion (115–120 lb steel plate, ~8\" forward offset). Unlocks lower-cost Titan/VEVOR CII attachments on Bobcat MT loaders, but always deduct adapter weight and 8\" CG shift before lifting heavy pallets."
+        },
+        {
+          "target_attachment_standard": "ssqa_full",
+          "adapter_name": "Bobcat MT to Full-Size SSQA Adapter",
+          "adapter_weight_lbs": 140,
+          "forward_cg_shift_in": 8.5,
+          "practical_rating": "not_recommended_heavy",
+          "notes": "Full-size 45\" SSQA powered or heavy attachments overwhelm MT100 1,000 lb ROC and 12 GPM hydraulic ceiling; avoid except for ultra-lightweight mechanical hitch/utility plates."
+        }
+      ],
+      "source_ref": "Bobcat MT100 Interface Spec, SmithCustomz MT Plate Dimensions (36\"x16\", 30.375\"–34.75\" pin span) & Skid Pro Guide",
+      "source_url": "https://www.bobcat.com/na/en/equipment/loaders/mini-track-loaders/mt100",
+      "verified_date": "2026-12-30"
+    },
+    {
+      "id": "ssqa_full",
+      "name": "Full-Size Universal Skid Steer Quick Attach (SSQA)",
+      "short_name": "Full-Size SSQA (45\")",
+      "standard_ref": "SAE J2513 / ISO 24410 Universal Skid Steer Quick-Attach",
+      "overall_width_in": 45.0,
+      "inner_width_in": 44.25,
+      "side_wall_thickness_in": 0.375,
+      "overall_height_in": 18.25,
+      "overall_depth_in": 5.0,
+      "backplate_thickness_in": 0.375,
+      "top_bar_thickness_in": 0.5,
+      "top_lip_angle_deg": 45,
+      "pin_spacing_center_in": 33.5,
+      "pin_diameter_in": 1.125,
+      "latch_slot_width_in": 4.5,
+      "bottom_lip_angle_deg": 120,
+      "typical_machines": [
+        "Full-size Skid Steer Loaders (Bobcat S-Series, Cat 200-Series, Kubota SSV)",
+        "Compact Track Loaders / CTLs (Kubota SVL75, Bobcat T76, Cat 259D3)",
+        "Utility Tractors with SSQA front-end loader"
+      ],
+      "direct_fit_ids": ["ssqa_full"],
+      "adapter_options": [
+        {
+          "target_attachment_standard": "cii_dingo",
+          "adapter_name": "Full-Size SSQA Machine to Mini CII Attachment Adapter",
+          "adapter_weight_lbs": 145,
+          "forward_cg_shift_in": 6.0,
+          "practical_rating": "caution_hydraulic_overdrive",
+          "notes": "WARNING: Mounting a mini CII hydraulic attachment on a full-size 18–35 GPM skid steer risks blowing mini attachment hydraulic motors/seals unless flow is throttled below attachment max GPM/PSI."
+        }
+      ],
+      "incompatible_notes": {
+        "bobcat_mt": "No standard direct commercial adapter is recommended to run proprietary Bobcat MT attachments on full-size 45\" SSQA loaders due to hydraulic overdrive and light-duty structural frame mismatch."
+      },
+      "source_ref": "SAE J2513 / ISO 24410 Standard & Mammoth Skid Steer SSQA Specification",
+      "source_url": "https://www.sae.org/standards/content/j2513_202203/",
+      "verified_date": "2026-12-30"
+    }
+  ]
+}
