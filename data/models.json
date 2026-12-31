@@ -35,7 +35,7 @@
       "street_price_usd_high": 20000,
       "price_market_note": "Discontinued new; active US used market pricing. Nominal peak hydraulic envelope (24.15 HHP) is power-limited by 24.8 HP diesel (~21.08 effective HHP @ 85% efficiency).",
       "source_ref": "Toro Dingo TX 525 Official Spec Sheet (Form 37466 / toro.com)",
-      "source_url": "https://www.toro.com/en/professional-contractor/compact-utility-loaders/tx-525-narrow-track-22323",
+      "source_url": "https://www.toro.com/en/product/22323",
       "verified_date": "2026-12-30"
     },
     {
@@ -70,7 +70,7 @@
       "street_price_usd_high": 46000,
       "price_market_note": "New dealer range ($22k–$35k typical used). TX 1000 Turbo variant aux flow is 13.2 GPM high / 4.9 GPM low at 3,000 PSI. Note: 15.2 GPM x 3,000 PSI exceeds 24.7 HP engine shaft limit simultaneously (power-limited ~12.0 GPM @ full 3,000 PSI relief).",
       "source_ref": "Toro Dingo TX 1000 Official Spec Sheet (toro.com)",
-      "source_url": "https://www.toro.com/en/professional-contractor/compact-utility-loaders/tx-1000-narrow-track-22580",
+      "source_url": "https://www.toro.com/en/product/22587",
       "verified_date": "2026-12-30"
     },
     {
@@ -105,7 +105,7 @@
       "street_price_usd_high": 28000,
       "price_market_note": "Wheeled benchmark rated at 50% of 1,030 lb tipping load per ISO 14397-1 (360.5 lb at 35%). High-flow aux circuit 10.8 GPM @ 3,250 PSI.",
       "source_ref": "Toro Dingo 323 Official Spec Sheet (toro.com)",
-      "source_url": "https://www.toro.com/en/professional-contractor/compact-utility-loaders/dingo-323-22318",
+      "source_url": "https://www.toro.com/en/product/22318",
       "verified_date": "2026-12-30"
     },
     {
@@ -245,7 +245,7 @@
       "street_price_usd_high": 46000,
       "price_market_note": "New dealer range ($20k–$31k used). Also available in 40 HP Kubota WG1605 gas variant.",
       "source_ref": "Vermeer S925TX Official Spec Sheet (vermeer.com)",
-      "source_url": "https://www.vermeer.com/na/mini-skid-steers/s925tx",
+      "source_url": "https://www.vermeer.com/na/mini-loaders/s925tx",
       "verified_date": "2026-12-30"
     },
     {
